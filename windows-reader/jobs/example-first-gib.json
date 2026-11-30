@@ -1,0 +1,14 @@
+{
+  "comment": "FAT2 and data up to 1 GiB forward, then FAT1 backwards (its start is next to the known bad spot), then trim the edges of failed blocks",
+  "steps": [
+    {"phase": "fast", "ranges": [[91597824, 183147008, "FAT2"], [183147008, 1073741824, "data-to-1GiB"]]},
+    {"phase": "fast", "ranges": [[48640, 91597824, "FAT1"]], "reverse": true},
+    {"phase": "trim", "ranges": [[48640, 1073741824, "FATs+data"]], "max_errors": 30}
+  ],
+  "max_errors": 40,
+  "max_error_seconds": 900,
+  "max_slow_reads": 6,
+  "slow_read_seconds": 25,
+  "job_max_errors": 80,
+  "job_max_error_seconds": 1500
+}

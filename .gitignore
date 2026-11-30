@@ -1,0 +1,14 @@
+# disk images, mapfiles and anything recovered: personal data, never commit
+*.img
+*.map
+*.map.*
+*.tsv
+*.log
+*.npy
+analysis/
+carved/
+jobs/*.done
+jobs/*.result.txt
+readdisk_status.txt
+dp-san.txt
+__pycache__/
