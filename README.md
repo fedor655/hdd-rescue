@@ -1,5 +1,7 @@
 # hdd-rescue — спасение данных с умирающего 2,5" HDD (FAT32) из-под Windows
 
+> Unfortunately, this page is not available in English yet. You can translate it yourself, for example with your browser's built-in translator.
+
 Набор инструментов и подробный разбор одного реального случая: внешний 750-ГБ диск
 (Toshiba MQ01ABD075 в USB-боксе, раздел FAT32 на весь диск) с большой нечитаемой зоной и
 запуском по 10 минут. Задача — снять образ максимально бережно, найти на нём конкретные важные данные
